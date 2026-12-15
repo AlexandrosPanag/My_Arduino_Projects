@@ -2,7 +2,7 @@
 
 <div align="center">
 
-[![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](http://creativecommons.org/licenses/by-nc-sa/4.0/)
+![License](https://img.shields.io/badge/license-CC%20BY--NC--SA%204.0-orange)
 [![Arduino](https://img.shields.io/badge/Arduino-00979D.svg?style=flat&logo=Arduino&logoColor=white)](https://www.arduino.cc/)
 [![C++](https://img.shields.io/badge/C++-00599C.svg?style=flat&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![IoT](https://img.shields.io/badge/IoT-Enabled-green.svg)](https://en.wikipedia.org/wiki/Internet_of_things)
