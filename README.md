@@ -39,14 +39,6 @@ Special recognition for providing access to advanced Arduino hardware, sensors, 
 | **Arduino Nano 33 IoT** | SAMD21, 48MHz, 256KB Flash, WiFi, Bluetooth | IoT applications, wireless communication | ✅ Laboratory Access |
 | **Arduino Nano BLE** | nRF52840, 64MHz, 1MB Flash, Bluetooth 5.0 | Bluetooth projects, low-power applications | ✅ Laboratory Access |
 
-### **Pin Configuration Reference**
-
-<div align="center">
-<img src="https://docs.arduino.cc/static/6ec5e4c2a6c0e9e46389d4f6dc924073/2f891/Pinout-UNOrev3_latest.png" alt="Arduino Uno Rev 3 Pinout" width="600"/>
-
-*Arduino Uno Rev 3 Pinout Diagram - Source: [Arduino Official Documentation](https://docs.arduino.cc/)*
-</div>
-
 ---
 
 ## ⚡ About Arduino Technology
